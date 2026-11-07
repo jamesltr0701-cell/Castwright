@@ -1,0 +1,4 @@
+interface:
+  display_name: "Character Board — Classic"
+  short_description: "Generate classic 2:1 multiview character identity boards"
+  default_prompt: "Use $character-board-classic with my portrait, character name, and short introduction to generate the classic 2:1 board with body angles, four expressions, and a large hero portrait."

@@ -1,164 +1,63 @@
 ---
 name: character-board
-description: "Generate and directly deliver one premium minimalist 2:1 character identity board image from an attached character portrait, a character name, and a short introduction. Use when the user asks for a Character Board or character reference board that strictly preserves the reference identity and visual style, completes a consistent full body from a cropped portrait, and combines front, side, back, high-angle, low-angle, four-expression, and tight hero-portrait studies."
+description: "Generate and directly deliver a compact 4:3 landscape character reference board on neutral gray: one large slightly angled bust at left, a neck-down front body in the center, and a complete rear full-body view at right. Use for Character Board or compact three-study identity-board requests. For the classic 2:1 multiview layout, select character-board-classic. Not for ordinary portraits, redesign or video prompts."
+license: "See LICENSE (Apache 2.0 + Commons Clause 1.0)"
 ---
 
 # Character Board
 
-Generate the finished character-board image with the built-in image-generation tool and deliver the image directly. Treat the generation prompt as an internal implementation detail. Do not return prompt text instead of the image unless the user explicitly asks for a prompt-only deliverable.
+Deliver one finished board image using the built-in image-generation tool. The default is a horizontal 4:3 composition with exactly three studies and only one visible face. Return prompt text instead only when the user explicitly requests a prompt-only deliverable.
 
-## Inputs
+## Read the references
 
-Use:
+Use the supplied character image as the identity and design authority. A local image must be inspected with the image-viewing tool before generation and included through the generator's supported image-input mechanism. Do not reconstruct the person from text while omitting their reference.
 
-1. One attached character reference image.
-2. Character name.
-3. A short character introduction, role, or personality note.
+If no usable image is supplied or selected from the project, ask for one. Infer a missing name or short role only when it is clear; do not block a usable visual request on a biography.
 
-If the image is missing, ask the user to attach it and stop. Ask for missing text only when it cannot be safely inferred.
+Supplementary references may own specifically assigned evidence such as clothing, body construction, footwear, a worn device or the back of the hairstyle. State those roles internally and preserve them during generation. An old board may supply design evidence without owning the new layout, pose count or expression. Do not merge conflicting faces or treat every image as equally authoritative. Ask only when an unresolved conflict materially changes the result.
 
-If the reference is a local file that is not already visible in the conversation, inspect it with the image-viewing tool before generation. When calling the image-generation tool, include the reference through its supported image-input mechanism. Never omit the reference or substitute a text-only reconstruction of it.
+Preserve the selected face, facial proportions, age impression, complexion, hair silhouette, body proportions, outfit, asymmetry, equipment placement, materials, medium and rendering style. Photorealistic skin does not authorize a different face, standardized beauty treatment, exaggerated pores or loss of the chosen character's appeal. A stylized source stays stylized.
 
-## Lock the reference
+If lower-body clothing, footwear or rear construction is not visible in any admitted source, make one minimal coherent completion and reuse it consistently. Do not invent decorative mechanisms or claim an unseen design was recovered from the portrait. Disclose consequential inferred areas briefly at delivery. A single portrait does not establish every unseen side, tooth or facial detail.
 
-Inspect whether the source is full body, partial body, bust, or close portrait.
+## Board layout
 
-First establish one strict reference-look lock from all observable identity traits, proportions, design details, and stylistic rules. Apply it consistently across every angle, pose, and expression.
+Use one flat or near-flat **neutral medium-gray background throughout**, without a colored cast, scenery, paper texture, decorative gradients or a palette sampled from the source environment. Keep studies separate with open gray space; no boxes, panels, dense labels or overlapping silhouettes.
 
-Preserve:
+Default to 4:3 landscape unless the user specifies another canvas. Arrange the three studies side by side, using approximately 40% of the width for the portrait and 30% for each body. These are usable design areas, not visible panels. Use nearly the full image height for the bodies, with safe margins and no cropped hands or footwear:
 
-- face, facial proportions, age impression, skin tone, and distinctive features
-- hairstyle and hair silhouette
-- all visible costume and accessory evidence
-- the source image's actual medium, rendering style, shape language, palette, texture, and finish
+1. **Left — one large bust.** Make facial identity the largest readable detail on the board. Include the complete crown, defining hairstyle, chin and identity-relevant ears or head accessories. Use a close head-and-upper-chest view; body detail is carried by the full-height front study, so do not automatically widen the portrait to the waist. Turn the face only **15–30 degrees in yaw** from straight-on; this is a slight turn, not a 45-degree three-quarter view, profile, head tilt or dramatic overhead angle. Keep the chin naturally level and the eyes readable. Choose the side that best preserves known identity or worn-device evidence unless specified otherwise. Use one natural expression, not an expression set.
+2. **Center — front body, neck down.** Show the character facing straight forward in a relaxed standing position, framed from the base of the neck or collar to the soles. The head is deliberately outside this study's crop; it is an editorial crop, not a decapitation, exposed cut surface, mannequin head socket or altered anatomy. Preserve the whole torso, both arms, hands, legs and shoes within the study. Do not restore a second front-facing head.
+3. **Right — complete rear full body.** Show the same character facing directly away, with the entire back of the head, hairstyle, neck, torso, arms, hands, legs and footwear visible. Do not turn the rear head back toward the camera or expose an extra face.
 
-Nothing visibly established may drift, relocate, disappear, duplicate, or be replaced; allow only perspective-dependent changes in visibility. Correct an obvious accidental anatomy or generation defect, such as a clearly malformed hand, only when it can be repaired without changing the intended design or stylization.
+Match the two bodies' actual scale and proportions, shoulder height and sole baseline. The rear head extends higher than the neck-down front crop; do not enlarge or stretch the front body to force matching top edges. Leave clear separation from the portrait. Keep important torso, limb and garment structures unobstructed and readable from the supplied sources; do not invent extra design detail to simulate sharpness.
 
-If the source is cropped, infer a simple coherent full body, lower outfit, and footwear once from visible evidence and the character introduction. Lock that minimal completion across every view. Never use the role to redesign the visible identity or invent decorative detail.
+Both body figures stand naturally with arms slightly clear of the torso and **hands empty**. Preserve worn accessories or body-attached equipment that belongs to the design, but do not attach a handheld story prop permanently to the character. Do not add action poses, alternate outfits, side or high/low-angle studies, expression rows, detail insets or duplicate portraits.
 
-## Exposure and color normalization
+Use no visible text by default. If the user supplies a character name for display, include that exact name once as a small unobtrusive title; no view labels, biographies, measurements, branding or watermark.
 
-Judge technical visibility separately from artistic intent. If the portrait is muddy, unintentionally underexposed, strongly color-cast, highlight-clipped, or so contrast-heavy that the face, costume, or identity details cannot be read reliably, apply restrained color, exposure, and tonal correction when interpreting it for the board.
+## Light and material
 
-Correct only enough to:
+Use readable, restrained neutral display lighting appropriate to the source medium, with consistent exposure across the studies. Remove environmental color spill only enough to reveal the established local colors and facial identity. The gray backdrop is a presentation choice, not permission to recolor skin, costume or mechanical parts.
 
-- restore readable facial, hair, skin, costume, and accessory detail
-- recover usable midtones and reduce accidental crushed shadows or clipped highlights
-- neutralize an unintended color cast
-- prevent the generated board from inheriting avoidable darkness or harsh tonal compression
+Keep illumination soft, with readable shadows and no clipped highlights, hard cast shadows, colored edge glow or rim-light treatment. Describe the light's effect without placing lamps, reflectors, stands or a photographic set in the image. The board should not embed scene-specific lighting that fights later reuse.
 
-Preserve:
+Keep natural skin or the source's intentional texture, material roughness, cloth weight and designed wear. Avoid beauty smoothing, plastic shine, arbitrary grime, false relief or invented surface detail. Correct an unmistakable accidental anatomy defect only without redesigning the selected character. Do not copy background scenery or flatten intentional material shading into a uniform fill.
 
-- the original hue relationships, restrained or vivid saturation character, and recognizable skin and costume colors
-- deliberate low-key lighting, chiaroscuro, shadow placement, light direction, and dramatic mood
-- the source medium, brushwork, texture, edge treatment, rendering style, and finish
-- intentional dark accents, stylized contrast, and palette design
+## Generate and inspect
 
-Do not flatten the lighting, turn a low-key portrait into a high-key image, relight the character from another direction, beautify the skin, remove texture, standardize the palette, or convert the artwork into a cleaner or more realistic style.
+Compose one concise internal specification with the actual references and their roles, the identity/design locks, gray background and three-study layout. Pass every relevant reference through the image tool's supported inputs; do not merely mention filenames in the prose prompt.
 
-Use one corrected visual baseline consistently across every view. When technical error and artistic intention are difficult to separate, make the minimum correction needed for reliable identity and costume readability; preserve style over normalization.
+Generate **one initial board**. Inspect the resulting image against the admitted references and check:
 
-## Use the character introduction lightly
+- The same identity is retained in the large bust; the face turn is slight and the complete hair silhouette fits.
+- Exactly three studies appear side by side: bust left, neck-down front center, full rear right. There is no extra front head, rear face or expression row.
+- The gray is neutral and the studies have clear spacing; the two bodies share scale, shoulder height and a foot baseline.
+- Clothing, body topology, proportions, worn devices and anatomical left/right placements agree across views. Hands and feet are complete where required; hands are empty.
+- The source medium and protected material distinctions survive. Guessed rear or lower details are not presented as established evidence.
 
-Silently compress the introduction into:
+Generation is not a guarantee of exact identity or mechanical topology. If a material mismatch remains, name it and deliver the result as a candidate for review rather than declaring fidelity achieved. Do not silently regenerate, upscale or create variants; another paid attempt needs current authorization. Never overwrite source images or promote the candidate to Accepted on the user's behalf.
 
-- a short role
-- one core mood
-- one understated posture tendency
-- four distinct but character-appropriate expression variations
+Deliver the generated image inline as the primary result, with a short note on any material limitation or inferred completion. Save a project-bound candidate at a new stable task path and return its link; preserve the original inputs. Keep the internal prompt out of the main response unless requested. If generation is unavailable or fails, explain that clearly instead of pretending prompt text is a completed board.
 
-Use this information to guide stance, gaze, expressions, and the inferred outfit. Do not create narrative scenes or additional pose studies.
-
-## Required board content
-
-Generate exactly one 2:1 board containing only:
-
-1. one large, slightly off-center primary front full-body view, facing the viewer with the head straight, eyes visible, and face sharp and unobstructed
-2. one side full-body view in a restrained pose
-3. one back full-body view in a restrained pose
-4. one complete high-angle top-down full-body view
-5. one complete low-angle full-body view
-6. exactly four small head-and-shoulders expression portraits: front-facing, left three-quarter, right three-quarter, and side profile; use a distinct expression and matching gaze direction in each
-7. one full-height tight hero close-up framed from the shoulders or upper chest upward, with the face rendered at the largest useful scale
-
-Do not add:
-
-- seated, leaning, crouching, action, or alternate-costume poses
-- silhouette studies
-- detail studies of eyes, hair, hands, fabric, shoes, or props
-- repeated portrait rows
-- extra turnaround angles
-- decorative objects or environmental fragments
-
-## Minimal editorial layout
-
-Create an open 2:1 composition inspired by a premium cinematic animation artbook or fashion character plate.
-
-- Use one clean flat or near-flat background color: soft ivory by default, or one restrained color field derived from the character palette.
-- Reserve the rightmost approximately 25% for the tight hero close-up. Fill this zone edge to edge and top to bottom with the portrait image; leave no outer margin or empty strip inside it.
-- Frame the hero close-up from the shoulders or upper chest upward. Make the face the dominant readable subject, while keeping the entire crown, chin, defining hair silhouette, ears when identity-relevant, and signature head accessories intact. Do not crop through the face or defining head silhouette.
-- Match the reference identity, facial proportions, rendering style, palette, texture, and lighting language in the hero close-up. Do not enlarge the face by changing its proportions or smoothing away identity detail. Place no text or other study over this zone.
-- Reserve the leftmost approximately 10–12% for the character name at the top and exactly four clearly separated expression portraits stacked vertically beneath it.
-- Use the central remaining approximately 63–65% for the large front full-body view plus the side, back, high-angle, and low-angle views. Keep the front view most prominent and the other views smaller but fully readable.
-- Allow restrained pose variation without sacrificing direct comparison of body proportions, costume construction, or footwear.
-- Separate every study with clear breathing room. Do not overlap figures or crop any required full-body view, expression face, or the complete head silhouette of the hero close-up.
-
-Avoid grids, cards, visible panel borders, contact sheets, technical diagrams, dense annotation systems, collage fragments, paper scraps, and repeated rectangular image tiles.
-
-## Minimal text
-
-Visible text must never dominate the page.
-
-Include only the exact character name as one clean editorial title at the top of the left section.
-
-Do not show view labels, `NAME:`, `ROLE:`, `CORE MOOD:`, `VISUAL SIGNATURE:`, secondary lines, biographies, paragraphs, slogans, measurements, or technical notes.
-
-## Identity consistency
-
-Keep the same face, facial proportions, hairstyle, skin tone, outfit, inferred lower-body design, footwear, body proportions, visual medium, and palette across every view.
-
-## Generate and deliver
-
-1. Compose one concise internal image-generation specification from the instructions above. Replace all inferred details before generation; leave no placeholders.
-2. Use the built-in image-generation tool with the attached portrait as the strict identity and style reference. Generate one board image by default.
-3. Inspect the result for identity consistency, complete bodies, the seven required study groups, minimal text, and an open unboxed layout.
-4. If the first result has a material identity, anatomy, cropping, text, or layout failure, make one targeted regeneration that explicitly corrects only those failures.
-5. Deliver the successful image inline as the primary response. Keep accompanying text to a brief completion note.
-
-Do not expose the internal prompt, offer prompt alternatives, or begin another filmmaking workflow unless the user asks. If image generation is unavailable or fails after the targeted retry, report the failure clearly; do not replace the requested image with prompt text.
-
-## Internal generation specification
-
-Build the generation request around these constraints:
-
-- Use case: stylized-concept.
-- Asset type: premium minimalist 2:1 character identity board.
-- Use the attached reference as the strict identity and style anchor.
-- Establish a strict reference-look lock before composing the board. Keep every visible identity and design feature fixed across views; permit only perspective-dependent visibility changes.
-- State the source coverage and any inferred lower outfit or footwear.
-- Preserve the exact visible identity, costume evidence, visual medium, and palette.
-- Repair only unmistakable accidental anatomy or generation defects, without redesigning or restyling the character.
-- If technical darkness, color cast, crushed shadows, clipped highlights, or extreme tonal compression obscures identity or costume evidence, request restrained color, exposure, and tonal normalization while explicitly preserving deliberate low-key lighting, contrast design, palette relationships, texture, and rendering style.
-- Request only the seven required study groups.
-- Specify the 10–12% left expression column, 63–65% central body-study field, and 25% right edge-to-edge tight hero close-up.
-- Require the hero close-up to prioritize facial detail at shoulder or upper-chest framing while preserving the complete head and defining silhouette.
-- Include only the exact character name as visible text.
-- Repeat the identity-consistency and complete-head-to-feet requirements.
-- Repeat all excluded poses, studies, objects, frames, grids, logos, and watermarks.
-
-## Quality gate
-
-Before finishing, verify:
-
-- an image was generated and is the primary deliverable
-- the attached reference was passed into image generation
-- the board contains only the requested seven study groups
-- the rightmost approximately 25% is filled edge to edge by a shoulder-up or upper-chest-up hero close-up with a large, detailed face and intact defining head silhouette
-- exactly four expression portraits use distinct front, left three-quarter, right three-quarter, and side-profile angles with matching gaze directions
-- silhouettes, detail studies, and extra poses are absent
-- visible text is limited to the exact character name
-- the layout uses open negative space rather than tiles or boxes
-- every required full-body view is complete from head to feet
-- full-body completion and reference-style inheritance remain consistent
-- exposure and color correction improves readability only where needed, without flattening deliberate lighting or changing the source style
-- no internal prompt or placeholder text is exposed
+This skill does not invoke Framewright, start video production, create other characters or use ChatCut. Follow current project generation and spending boundaries.

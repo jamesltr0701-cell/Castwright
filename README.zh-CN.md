@@ -1,0 +1,74 @@
+# Character Board
+
+<p align="center"><img src="docs/assets/character-board-hero-banner.png" alt="Character Board：Classic 2:1 与 Compact 4:3 两种排版" width="100%"></p>
+
+> 同一仓库，两种可以独立安装的人物参考卡 Skill。
+
+Codex Skills · 源码可见 · [English](README.md)
+
+从已有角色参考出发，直接交付一张人物卡图片。可以选择集中呈现一张大脸与正背面身体的 Compact，也可以选择包含多个角度与表情的 Classic。两者均保留参考身份、服装、比例、材质与原有视觉风格；只有明确要求仅交提示词时，才改为纯文本交付。
+
+## 选择排版
+
+| | Compact 新版 | Classic 经典版 |
+| --- | --- | --- |
+| 安装目录 | [`skill/character-board/`](skill/character-board/) | [`skill/character-board-classic/`](skill/character-board-classic/) |
+| 调用名 | `$character-board` | `$character-board-classic` |
+| 默认画幅 | 4:3 横版 | 2:1 横版 |
+| 脸部 | 一张15–30°轻偏转的大胸像 | 大幅主肖像与四个表情肖像 |
+| 身体 | 中间颈部以下正面身体，右侧含头背面全身 | 正面、侧面、背面、俯视与仰视全身 |
+| 排版 | 左侧胸像，两幅身体用满可用高度 | 左侧表情，中央身体研究，右侧大肖像 |
+| 背景 | 中性灰 | 克制纯色，默认柔和象牙白 |
+| 适合 | 集中画面面积呈现脸部及正背面身体细节 | 在一张图中查看更多角度与表情 |
+
+旧版多视图排版保留为独立的 Classic。现有 `character-board` 安装路径采用新版 Compact。两者可以任选，也可以同时安装；调用名不同，互不依赖。
+
+## 安装与使用
+
+安装新版 Compact：
+
+```text
+$skill-installer install the skill from https://github.com/jamesltr0701-cell/ai-filmmaking-md-studio/tree/main/skill/character-board
+```
+
+安装经典版 Classic：
+
+```text
+$skill-installer install the skill from https://github.com/jamesltr0701-cell/ai-filmmaking-md-studio/tree/main/skill/character-board-classic
+```
+
+也可以将选中的整个目录复制到项目的 `.agents/skills/` 下，保留对应目录名和其中的 `LICENSE`、`NOTICE`。已有同名安装时，通过原来的更新方式替换，不再并列安装第二份同名 Skill。
+
+附上角色参考图，按需提供人物名和简短介绍，再调用对应 Skill：
+
+```text
+$character-board
+用这张参考做一张中性灰底的4:3人物卡。
+保留脸、服装与机械身体设计。
+```
+
+```text
+$character-board-classic
+用这张参考做经典2:1多视图人物卡。
+人物名：林。安静、务实的维修技师。
+```
+
+写实来源保持写实，风格化来源保持其原有画风。多张参考分别负责脸、服装或身体设计时，应说明职责。两个 Skill 都不会自动启动视频生成、Framewright 编译或剪辑工程操作。
+
+## 参考范围
+
+新版正面身体以干净的颈部裁切省略头部，背面保留后脑和发型、不露脸。两幅身体保持相同比例、肩部高度与脚线，双手空置，关键身体结构保持可读。
+
+人物卡能整理已有依据，不能证明未展示的侧脸、牙齿、身体或机械结构。未知部分的补全仍需审阅；生成结果在接受前是候选，不覆盖原参考。排版与文本核对不等于已经验证后续图像／视频的身份漂移更低。
+
+## 仓库与相关项目
+
+两个 Skill 的唯一可编辑源为本仓库 `skill/` 下对应目录。公开说明和矢量／PNG banner 一并保存；私人制作材料、角色图片与本地验证记录不进入发布包。已退役工具保留于 Git 历史，不再作为当前安装入口。
+
+[Framewright](https://github.com/jamesltr0701-cell/framewright)负责导演意图到影视生成提示词的编译；[Playwright](https://github.com/jamesltr0701-cell/Playwright)负责编剧与表演蓝图。Character Board 可以独立使用。
+
+## 授权与署名
+
+原创 Character Board 材料采用与 Framewright、Playwright 相同的 [Apache License 2.0 + Commons Clause License Condition v1.0](LICENSE)。这是 **source available／源码可见** 的授权；两种排版适用同一条款，各自安装目录均含完整 `LICENSE` 与 `NOTICE`。
+
+再分发 Skill 时保留项目归属和适用授权通知，详见 [NOTICE](NOTICE)。使用它制作角色图片、影片、广告等创作作品，不要求因此在作品中署名 Tairan Li。
