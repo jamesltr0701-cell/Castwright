@@ -28,13 +28,13 @@ Codex Skills · 源码可见 · [English](README.md)
 安装新版 Compact：
 
 ```text
-$skill-installer install the skill from https://github.com/jamesltr0701-cell/ai-filmmaking-md-studio/tree/main/skill/character-board
+$skill-installer install the skill from https://github.com/jamesltr0701-cell/character-board/tree/main/skill/character-board
 ```
 
 安装经典版 Classic：
 
 ```text
-$skill-installer install the skill from https://github.com/jamesltr0701-cell/ai-filmmaking-md-studio/tree/main/skill/character-board-classic
+$skill-installer install the skill from https://github.com/jamesltr0701-cell/character-board/tree/main/skill/character-board-classic
 ```
 
 也可以将选中的整个目录复制到项目的 `.agents/skills/` 下，保留对应目录名和其中的 `LICENSE`、`NOTICE`。已有同名安装时，通过原来的更新方式替换，不再并列安装第二份同名 Skill。

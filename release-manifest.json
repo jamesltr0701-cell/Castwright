@@ -18,8 +18,8 @@
     ".gitignore": "2c61771758df3e2c5a124523bc6182bd68aaf24fad5bf35178b69ccadb7c158a",
     "LICENSE": "9a3b4b9eedbd77f7eea009a983aaec4f2e1dcfdf9011080aeb3922c6ea7de6eb",
     "NOTICE": "10cfe0b380db8831ad51321794fda943f78c4870f65abc8436d4b8ed081d2af9",
-    "README.md": "367c96c61d2ca20ed38ae67772ad70fe2b385eefc4100d4e2597cc6086965e6d",
-    "README.zh-CN.md": "4322c6ee441771e2329c43b405182b16975b9b42e762b12e2007cad887021b99",
+    "README.md": "1840855ce170cd6ad5d3ce0b65bd54c69588748a779d303f656c1e867bfea12e",
+    "README.zh-CN.md": "b597317ac9d54cb19346dce7aa36a5fc6005d0a237fbec9f6759d82abf581a40",
     "docs/assets/character-board-hero-banner.png": "00927576c9829a27914e42c0d58402b0287ad2b32a0d89c886baacc3288c523c",
     "docs/assets/character-board-hero-banner.svg": "7cfe881c59de5d7b9bf4f6452ae68498bd3c51d585c7388566ba6c59841c2606",
     "skill/character-board/LICENSE": "9a3b4b9eedbd77f7eea009a983aaec4f2e1dcfdf9011080aeb3922c6ea7de6eb",
@@ -30,5 +30,6 @@
     "skill/character-board-classic/NOTICE": "10cfe0b380db8831ad51321794fda943f78c4870f65abc8436d4b8ed081d2af9",
     "skill/character-board-classic/SKILL.md": "731bd3924315c267a07e455f3715b09d1c9f85ea896072ff7d9ea7a18959ebc2",
     "skill/character-board-classic/agents/openai.yaml": "0a5f87148752182c4b1442536e7509d43cecae2dd98e108de8c81d011cdf98fc"
-  }
+  },
+  "repository": "https://github.com/jamesltr0701-cell/character-board"
 }

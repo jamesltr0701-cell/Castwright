@@ -30,13 +30,13 @@ Classic preserves the earlier multiview layout as a separate Skill. Compact is t
 For Compact, ask Codex:
 
 ```text
-$skill-installer install the skill from https://github.com/jamesltr0701-cell/ai-filmmaking-md-studio/tree/main/skill/character-board
+$skill-installer install the skill from https://github.com/jamesltr0701-cell/character-board/tree/main/skill/character-board
 ```
 
 For Classic:
 
 ```text
-$skill-installer install the skill from https://github.com/jamesltr0701-cell/ai-filmmaking-md-studio/tree/main/skill/character-board-classic
+$skill-installer install the skill from https://github.com/jamesltr0701-cell/character-board/tree/main/skill/character-board-classic
 ```
 
 Alternatively, copy the chosen folder into your project's `.agents/skills/` under its matching name. Keep its `LICENSE` and `NOTICE` with it. To update an existing installation, replace that installed Skill through your usual update workflow rather than installing a second copy under the same name.
