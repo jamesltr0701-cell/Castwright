@@ -6,7 +6,7 @@
 
 Codex Skills · Source available · [简体中文](README.zh-CN.md)
 
-Character Board turns an existing character reference into one finished board image. Choose the layout that suits the reference you need: a compact board with one large face and two body views, or the classic board with multiple angles and expressions.
+Character Board defaults to **Compact** for production. It creates one board from character references and supports wardrobe changes, character states and local repairs. For a review alone, supply the existing board. Classic is available by explicit invocation only.
 
 Both preserve the supplied character's identity, outfit, proportions, materials and visual style. They generate the board directly; prompt text is the deliverable only when you explicitly request it.
 
@@ -17,7 +17,7 @@ Both preserve the supplied character's identity, outfit, proportions, materials 
 | Installable folder | [`skill/character-board/`](skill/character-board/) | [`skill/character-board-classic/`](skill/character-board-classic/) |
 | Invocation | `$character-board` | `$character-board-classic` |
 | Default canvas | 4:3 landscape | 2:1 landscape |
-| Face | One large bust, turned 15–30 degrees | Large hero portrait plus four expression portraits |
+| Face | Eye-level, frontal and relaxed by default, slight turn for defining details | Large hero portrait plus four expression portraits |
 | Body | Neck-down front at center; complete rear at right | Front, side, back, high-angle and low-angle full-body studies |
 | Layout | Bust at left, two full-height bodies alongside | Expression column at left, body studies in the center, hero portrait at right |
 | Background | Neutral gray | Restrained flat color; soft ivory by default |
@@ -59,7 +59,7 @@ The reference's visual medium stays intact: photorealistic sources remain photor
 
 ## What a board establishes
 
-The Compact front-body study deliberately omits the head as a clean reference-sheet crop. The rear retains the head and hairstyle, with no face visible. The two bodies share physical scale, shoulder height and a foot baseline. Empty hands and clear spacing keep body design readable.
+Compact checks each study separately. The center view ends at the collar with gray above it. The rear keeps the whole head and hairstyle without showing a face. Compare soles, knees, pelvis and shoulders across both views. For changes, check the protected features against the approved reference and the edit target. The review flags defects and uncertainties for your decision. It does not authorize a paid retry.
 
 A board can organize reference evidence; it cannot prove unseen anatomy, an unknown side profile, teeth or mechanical construction. Inferred design remains subject to review. Generated boards are candidates until you accept them, and should not overwrite the original references. Layout and text checks do not establish lower identity drift in later image or video generation.
 

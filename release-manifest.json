@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-07",
+  "date": "2026-12-12",
   "collection": "Character Board",
   "variants": {
     "compact": {
@@ -18,18 +18,18 @@
     ".gitignore": "2c61771758df3e2c5a124523bc6182bd68aaf24fad5bf35178b69ccadb7c158a",
     "LICENSE": "9a3b4b9eedbd77f7eea009a983aaec4f2e1dcfdf9011080aeb3922c6ea7de6eb",
     "NOTICE": "10cfe0b380db8831ad51321794fda943f78c4870f65abc8436d4b8ed081d2af9",
-    "README.md": "1840855ce170cd6ad5d3ce0b65bd54c69588748a779d303f656c1e867bfea12e",
-    "README.zh-CN.md": "b597317ac9d54cb19346dce7aa36a5fc6005d0a237fbec9f6759d82abf581a40",
+    "README.md": "ba6a3e4aeeecbc74d648829be284f5b5f0c769f0812181f12460c70f419d4968",
+    "README.zh-CN.md": "79c9dde5982fa3cae48872d08df67313556275427ee058d237eff9f2e0f0e1a9",
     "docs/assets/character-board-hero-banner.png": "00927576c9829a27914e42c0d58402b0287ad2b32a0d89c886baacc3288c523c",
     "docs/assets/character-board-hero-banner.svg": "7cfe881c59de5d7b9bf4f6452ae68498bd3c51d585c7388566ba6c59841c2606",
     "skill/character-board/LICENSE": "9a3b4b9eedbd77f7eea009a983aaec4f2e1dcfdf9011080aeb3922c6ea7de6eb",
     "skill/character-board/NOTICE": "10cfe0b380db8831ad51321794fda943f78c4870f65abc8436d4b8ed081d2af9",
-    "skill/character-board/SKILL.md": "a8a697a38a35ea516a7f4b9a9927ac2730cf17d6cd7465791847dd050a9b8e96",
-    "skill/character-board/agents/openai.yaml": "978563c9f92fbe723855efb8254baeeb29e34f43c8572c6efa67da16f2b6b6f4",
+    "skill/character-board/SKILL.md": "616a17dbc5ce475d2ec261337299a2862ea580a1e51e7aa32d311a3218ea53ef",
+    "skill/character-board/agents/openai.yaml": "3ecc462276ce46a9ed88e9a26112060fe6f7884581a394910a2921782a4bd251",
     "skill/character-board-classic/LICENSE": "9a3b4b9eedbd77f7eea009a983aaec4f2e1dcfdf9011080aeb3922c6ea7de6eb",
     "skill/character-board-classic/NOTICE": "10cfe0b380db8831ad51321794fda943f78c4870f65abc8436d4b8ed081d2af9",
-    "skill/character-board-classic/SKILL.md": "731bd3924315c267a07e455f3715b09d1c9f85ea896072ff7d9ea7a18959ebc2",
-    "skill/character-board-classic/agents/openai.yaml": "0a5f87148752182c4b1442536e7509d43cecae2dd98e108de8c81d011cdf98fc"
+    "skill/character-board-classic/SKILL.md": "719d74bc025bae39d7faacc46a2cb2e1bae544c0a948773f2430d5343402d46a",
+    "skill/character-board-classic/agents/openai.yaml": "2031f6d28388d439bbb17e787a9c2c564bed4990241bbae4638a58e4bcc54005"
   },
   "repository": "https://github.com/jamesltr0701-cell/character-board"
 }

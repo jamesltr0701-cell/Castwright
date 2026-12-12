@@ -1,4 +1,4 @@
 interface:
   display_name: "Character Board — Compact"
   short_description: "Generate compact 4:3 character boards with one face"
-  default_prompt: "Use $character-board with my character reference to generate a neutral-gray 4:3 landscape board: one large angled bust at left, a neck-down front body in the center, and a complete rear view at right."
+  default_prompt: "Use $character-board to create a Compact 4:3 board with a large eye-level bust at left, a neck-down front view in the center and a complete rear view at right, then check head placement and body alignment."

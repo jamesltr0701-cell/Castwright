@@ -1,6 +1,6 @@
 ---
 name: character-board-classic
-description: "Generate and directly deliver the classic multiview 2:1 character identity board image from an attached character portrait, a character name, and a short introduction. Use when the user selects Character Board Classic or requests the 2:1 multiview layout that preserves the reference identity and visual style, completes a consistent full body from a cropped portrait, and combines front, side, back, high-angle, low-angle, four-expression, and tight hero-portrait studies."
+description: "Only for explicit Character Board Classic requests. Generate the legacy 2:1 multiview board with five body angles, four expressions and a hero portrait."
 license: "See LICENSE (Apache 2.0 + Commons Clause 1.0)"
 ---
 

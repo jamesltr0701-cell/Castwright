@@ -1,12 +1,14 @@
 ---
 name: character-board
-description: "Generate and directly deliver a compact 4:3 landscape character reference board on neutral gray: one large slightly angled bust at left, a neck-down front body in the center, and a complete rear full-body view at right. Use for Character Board or compact three-study identity-board requests. For the classic 2:1 multiview layout, select character-board-classic. Not for ordinary portraits, redesign or video prompts."
+description: "Default Compact Character Board for character sheets, 角色卡 and 人物卡. Generate or revise one 4:3 board with one face, a neck-down front view and a complete rear view. Use for wardrobe and state continuity or to review an existing board. Excludes ordinary portraits and video prompts."
 license: "See LICENSE (Apache 2.0 + Commons Clause 1.0)"
 ---
 
 # Character Board
 
-Deliver one finished board image using the built-in image-generation tool. The default is a horizontal 4:3 composition with exactly three studies and only one visible face. Return prompt text instead only when the user explicitly requests a prompt-only deliverable.
+Use Compact when the user leaves the layout open. Do not ask them to choose a version or suggest Classic as a fallback. A different aspect ratio or an older multiview reference alone does not change the layout. Reserve Classic for explicit requests.
+
+For review only, inspect the supplied board and return the verdict without generating. If the original references are missing, assess the layout and mark likeness unverified. For prompt-only requests, return the specification and stop before generation. Otherwise deliver one finished board image using the built-in image-generation tool. The default is a horizontal 4:3 composition with exactly three studies and only one visible face.
 
 ## Read the references
 
@@ -20,17 +22,28 @@ Preserve the selected face, facial proportions, age impression, complexion, hair
 
 If lower-body clothing, footwear or rear construction is not visible in any admitted source, make one minimal coherent completion and reuse it consistently. Do not invent decorative mechanisms or claim an unseen design was recovered from the portrait. Disclose consequential inferred areas briefly at delivery. A single portrait does not establish every unseen side, tooth or facial detail.
 
+## Keep the same character across changes
+
+Before composing the request, identify the current approved version for this character and story stage if one exists. Decide what to keep, what changes and what remains unknown. Use project records when supplied, not the highest filename revision. Never treat a rejected candidate as the new identity reference.
+
+- **First board.** Use the clearest selected portrait for facial features and a complete figure for head size relative to shoulders, limb lengths and build. Never derive body proportions from a magnified face, a neck-down crop or a fixed head-count formula.
+- **Wardrobe or state change.** Compare sibling looks to the same approved identity. Use period-specific evidence for age and hair. A clothing model supplies cut, fabric and fit only. Preserve underlying anatomy, unchanged layers and footwear. For a staged modification, specify where the change begins and ends, how it connects, and which earlier parts remain. Update every affected view, including the bust when its neckline changes.
+- **Local repair.** Use the board being corrected as the edit target. Limit the edit to the defect and its necessary consequences. Compare untouched areas to that board afterward, especially the portrait. If only the center head is wrong, restore gray above the existing collar and preserve the neckline, shoulders, body scale and other studies.
+- **Shot requirements.** When a script or shot brief is supplied, protect the details the shot relies on, such as the color visible behind a shoulder. Distinguish removable items from permanent anatomy. Keep transient actions and prop handling out of the standing studies. Flag missing evidence for a critical angle or expression without automatically generating extra views.
+
+Track asymmetric features by the **character's own side**. Their left appears on the viewer's right in front and the viewer's left from behind. Check attachment points, joints and clothing openings across views, allowing for occlusion.
+
 ## Board layout
 
 Use one flat or near-flat **neutral medium-gray background throughout**, without a colored cast, scenery, paper texture, decorative gradients or a palette sampled from the source environment. Keep studies separate with open gray space; no boxes, panels, dense labels or overlapping silhouettes.
 
 Default to 4:3 landscape unless the user specifies another canvas. Arrange the three studies side by side, using approximately 40% of the width for the portrait and 30% for each body. These are usable design areas, not visible panels. Use nearly the full image height for the bodies, with safe margins and no cropped hands or footwear:
 
-1. **Left — one large bust.** Make facial identity the largest readable detail on the board. Include the complete crown, defining hairstyle, chin and identity-relevant ears or head accessories. Use a close head-and-upper-chest view; body detail is carried by the full-height front study, so do not automatically widen the portrait to the waist. Turn the face only **15–30 degrees in yaw** from straight-on; this is a slight turn, not a 45-degree three-quarter view, profile, head tilt or dramatic overhead angle. Keep the chin naturally level and the eyes readable. Choose the side that best preserves known identity or worn-device evidence unless specified otherwise. Use one natural expression, not an expression set.
+1. **Left — one large bust.** Make facial identity the largest readable detail on the board. Include the complete crown, defining hairstyle, chin and identity-relevant ears or head accessories. Use a close head-and-upper-chest view; body detail is carried by the full-height front study, so do not automatically widen the portrait to the waist. Default to a frontal, eye-level, relaxed closed-mouth portrait with level chin and readable eyes. Use a slight 15–30 degree turn when it better shows a defining feature or matches the chosen evidence, or follow a requested angle. Keep one expression.
 2. **Center — front body, neck down.** Show the character facing straight forward in a relaxed standing position, framed from the base of the neck or collar to the soles. The head is deliberately outside this study's crop; it is an editorial crop, not a decapitation, exposed cut surface, mannequin head socket or altered anatomy. Preserve the whole torso, both arms, hands, legs and shoes within the study. Do not restore a second front-facing head.
 3. **Right — complete rear full body.** Show the same character facing directly away, with the entire back of the head, hairstyle, neck, torso, arms, hands, legs and footwear visible. Do not turn the rear head back toward the camera or expose an extra face.
 
-Match the two bodies' actual scale and proportions, shoulder height and sole baseline. The rear head extends higher than the neck-down front crop; do not enlarge or stretch the front body to force matching top edges. Leave clear separation from the portrait. Keep important torso, limb and garment structures unobstructed and readable from the supplied sources; do not invent extra design detail to simulate sharpness.
+Describe the pair as two projections of the same standing body at a common camera height and scale. Fit the complete rear figure first. Transfer its sole line, knees, pelvis and shoulder joints to the front, then omit only the front head. Leave uninterrupted neutral gray above the center neckline up to the top edge. Keep the rear crown higher. Never align the tops of the two silhouettes or stretch the front to fill that space. Leave a continuous clear gray gap between adjacent studies without visible guide lines. Leave clear separation from the portrait. Keep important torso, limb and garment structures unobstructed and readable from the supplied sources; do not invent extra design detail to simulate sharpness.
 
 Both body figures stand naturally with arms slightly clear of the torso and **hands empty**. Preserve worn accessories or body-attached equipment that belongs to the design, but do not attach a handheld story prop permanently to the character. Do not add action poses, alternate outfits, side or high/low-angle studies, expression rows, detail insets or duplicate portraits.
 
@@ -44,17 +57,21 @@ Keep illumination soft, with readable shadows and no clipped highlights, hard ca
 
 Keep natural skin or the source's intentional texture, material roughness, cloth weight and designed wear. Avoid beauty smoothing, plastic shine, arbitrary grime, false relief or invented surface detail. Correct an unmistakable accidental anatomy defect only without redesigning the selected character. Do not copy background scenery or flatten intentional material shading into a uniform fill.
 
-## Generate and inspect
+## Generate
 
 Compose one concise internal specification with the actual references and their roles, the identity/design locks, gray background and three-study layout. Pass every relevant reference through the image tool's supported inputs; do not merely mention filenames in the prose prompt.
 
-Generate **one initial board**. Inspect the resulting image against the admitted references and check:
+Include the center crop and shared body landmarks explicitly in the generation request. Avoid describing the pair as two complete head-to-toe figures. Generate **one initial board** for a creation or edit request.
 
-- The same identity is retained in the large bust; the face turn is slight and the complete hair silhouette fits.
-- Exactly three studies appear side by side: bust left, neck-down front center, full rear right. There is no extra front head, rear face or expression row.
-- The gray is neutral and the studies have clear spacing; the two bodies share scale, shoulder height and a foot baseline.
-- Clothing, body topology, proportions, worn devices and anatomical left/right placements agree across views. Hands and feet are complete where required; hands are empty.
-- The source medium and protected material distinctions survive. Guessed rear or lower details are not presented as established evidence.
+## Inspect the actual image before delivery
+
+Inspect the whole board for layout, then compare the details with the sources at sufficient resolution. For reviews, run the same checks on the existing image. Mark each check pass, fail or uncertain internally. Never infer a pass from prompt wording.
+
+1. **Count by location.** Left has one intact head and the only visible face. Center has zero heads. Inspect the space above the collar for any chin, hair, head outline, blurred face or placeholder. Right has one intact rear head and zero visible faces. A faceless center head still fails. Check the three silhouettes stay separate and hands and feet fit.
+2. **Compare horizontal landmarks.** Trace across from the rear soles to the front soles, then compare knee centers, pelvis and the midpoint of the two shoulder joints. Use corresponding anatomical points even under different collar heights, pads or bags. Check each shoulder for unintended tilt, allowing documented asymmetry. A common vertical offset suggests placement error. A growing offset toward the shoulders suggests scale drift. A single displaced joint suggests local distortion. Flag visible mismatch, never force natural asymmetry level. If clothing hides a landmark, use available evidence and disclose material uncertainty.
+3. **Compare identity and state.** Check face, stance, side-specific features, connections, shared layers, empty hands, materials, neutral light and shot-critical details. For revisions compare both the requested change and the protected regions against the starting image.
+
+Report a brief layout verdict covering head placement and body alignment. A wrong head count, second face, clipped body, overlapping studies, clear alignment error or material identity/state drift makes the candidate **needs correction**. Name the affected view and smallest repair. For inconclusive evidence mark **needs review**. Even a passing candidate awaits the user's acceptance.
 
 Generation is not a guarantee of exact identity or mechanical topology. If a material mismatch remains, name it and deliver the result as a candidate for review rather than declaring fidelity achieved. Do not silently regenerate, upscale or create variants; another paid attempt needs current authorization. Never overwrite source images or promote the candidate to Accepted on the user's behalf.
 
