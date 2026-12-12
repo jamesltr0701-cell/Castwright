@@ -33,6 +33,17 @@ Before composing the request, identify the current approved version for this cha
 
 Track asymmetric features by the **character's own side**. Their left appears on the viewer's right in front and the viewer's left from behind. Check attachment points, joints and clothing openings across views, allowing for occlusion.
 
+## Set a body proportion profile
+
+Before generation or review, record a short internal profile for this character at this story age. Resolve each trait in order: current user direction, designated build reference, approved same-age body, visible source evidence, then conservative design inference. Carry the approved profile across outfits and repairs. Change only directed traits. Compare each revision to that anchor, never to a chain of unapproved edits.
+
+Capture age impression and build, relative head size and shoulder span, shoulder/waist/hip silhouette, torso versus leg length, thigh versus lower leg and limb thickness. Distinguish observed traits from inferred ones. A portrait alone leaves body shape open. Do not require a measurement form.
+
+Only for missing evidence, rough design starting points in head heights are infant/toddler 4–5, young child 5–6, school-age 6–7, teen 6.5–7.5, ordinary adult 7–7.5, elongated adult 7.5–8 and fashion-tall adult 8–8.5. These are optional drawing cues, never age tests, acceptance thresholds or reasons to override a stylized design.
+
+- For a child, preserve age-specific head scale, shoulder width, torso and limb lengths together. Avoid a scaled-down adult or an automatic long-legged fashion pose.
+- For a tall, slender character, retain the chosen pelvis height, leg share, shoulder span and limb taper. Avoid shortening the legs to fit, stretching the calves alone or shrinking the head to meet a number.
+
 ## Board layout
 
 Use one flat or near-flat **neutral medium-gray background throughout**, without a colored cast, scenery, paper texture, decorative gradients or a palette sampled from the source environment. Keep studies separate with open gray space; no boxes, panels, dense labels or overlapping silhouettes.
@@ -61,7 +72,7 @@ Keep natural skin or the source's intentional texture, material roughness, cloth
 
 Compose one concise internal specification with the actual references and their roles, the identity/design locks, gray background and three-study layout. Pass every relevant reference through the image tool's supported inputs; do not merely mention filenames in the prose prompt.
 
-Include the center crop and shared body landmarks explicitly in the generation request. Avoid describing the pair as two complete head-to-toe figures. Generate **one initial board** for a creation or edit request.
+Include the center crop, shared body landmarks and the profile's distinctive visual cues in the generation request. Apply them to both bodies at one scale. Avoid describing the pair as two complete head-to-toe figures. Generate **one initial board** for a creation or edit request.
 
 ## Inspect the actual image before delivery
 
@@ -69,9 +80,10 @@ Inspect the whole board for layout, then compare the details with the sources at
 
 1. **Count by location.** Left has one intact head and the only visible face. Center has zero heads. Inspect the space above the collar for any chin, hair, head outline, blurred face or placeholder. Right has one intact rear head and zero visible faces. A faceless center head still fails. Check the three silhouettes stay separate and hands and feet fit.
 2. **Compare horizontal landmarks.** Trace across from the rear soles to the front soles, then compare knee centers, pelvis and the midpoint of the two shoulder joints. Use corresponding anatomical points even under different collar heights, pads or bags. Check each shoulder for unintended tilt, allowing documented asymmetry. A common vertical offset suggests placement error. A growing offset toward the shoulders suggests scale drift. A single displaced joint suggests local distortion. Flag visible mismatch, never force natural asymmetry level. If clothing hides a landmark, use available evidence and disclose material uncertainty.
-3. **Compare identity and state.** Check face, stance, side-specific features, connections, shared layers, empty hands, materials, neutral light and shot-critical details. For revisions compare both the requested change and the protected regions against the starting image.
+3. **Compare proportions to the profile independently.** Both bodies can align yet both be wrong. At comparable perspective and scale, match shoulder-to-sole height to the anchor and check pelvis and knee positions, silhouette widths and limb thickness. Check rear head width against shoulders where visible. Allow for clothing, padding and hair. Estimate total height in heads only from a single upright full figure with readable skull crown, chin and feet, discounting hair, headwear and shoe lift. Never combine the enlarged bust with the center body or substitute a rear collar for a hidden chin. Use visible landmarks instead. Mark an unsupported exact target unverified.
+4. **Compare identity and state.** Check face, stance, side-specific features, connections, shared layers, empty hands, materials, neutral light and shot-critical details. For revisions compare both the requested change and the protected regions against the starting image.
 
-Report a brief layout verdict covering head placement and body alignment. A wrong head count, second face, clipped body, overlapping studies, clear alignment error or material identity/state drift makes the candidate **needs correction**. Name the affected view and smallest repair. For inconclusive evidence mark **needs review**. Even a passing candidate awaits the user's acceptance.
+Report a brief verdict covering head placement, body alignment and proportion fidelity separately. A wrong number of heads, second face, clipped body, overlapping studies, clear alignment error or material drift in age, build, proportions, identity or state makes the candidate **needs correction**. Name the affected view and smallest repair. For inconclusive evidence mark **needs review**. Even a passing candidate awaits the user's acceptance.
 
 Generation is not a guarantee of exact identity or mechanical topology. If a material mismatch remains, name it and deliver the result as a candidate for review rather than declaring fidelity achieved. Do not silently regenerate, upscale or create variants; another paid attempt needs current authorization. Never overwrite source images or promote the candidate to Accepted on the user's behalf.
 

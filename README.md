@@ -63,6 +63,8 @@ Compact checks each study separately. The center view ends at the collar with gr
 
 A board can organize reference evidence; it cannot prove unseen anatomy, an unknown side profile, teeth or mechanical construction. Inferred design remains subject to review. Generated boards are candidates until you accept them, and should not overwrite the original references. Layout and text checks do not establish lower identity drift in later image or video generation.
 
+Compact checks build separately from alignment. Even when the views line up, it compares head size relative to shoulders, torso and leg lengths, and limb thickness against the character at that age. Wardrobe changes and repairs retain the approved build. With only a portrait, inferred proportions are disclosed. The enlarged bust and cropped body cannot establish a numerical head-to-body ratio.
+
 ## Repository
 
 The canonical editable source for these two Skills is this repository's `skill/` directory. Public documentation and the vector/raster banner live alongside them. Private production materials, character images and local evaluation records are excluded. Earlier retired tools remain available in Git history rather than as current installable entrypoints.
