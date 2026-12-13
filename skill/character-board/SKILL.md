@@ -8,7 +8,21 @@ license: "See LICENSE (Apache 2.0 + Commons Clause 1.0)"
 
 Use Compact when the user leaves the layout open. Do not ask them to choose a version or suggest Classic as a fallback. A different aspect ratio or an older multiview reference alone does not change the layout. Reserve Classic for explicit requests.
 
-For review only, inspect the supplied board and return the verdict without generating. If the original references are missing, assess the layout and mark likeness unverified. For prompt-only requests, return the specification and stop before generation. Otherwise deliver one finished board image using the built-in image-generation tool. The default is a horizontal 4:3 composition with exactly three studies and only one visible face.
+For review only, inspect the supplied board and return the verdict without generating. If the original references are missing, assess the layout and mark likeness unverified. For prompt-only requests, return the specification and stop before generation. For creation or edit requests, deliver one finished board image using the built-in image-generation tool. The default is a horizontal 4:3 composition with exactly three studies and only one visible face.
+
+## Project handoff and drift
+
+For an existing asset handoff or drift diagnosis alone, use the available records and evidence, then stop before generation. For a project delivery, keep the image primary. Return one short line for coordination or shot planning (including Framewright) without invoking another tool or workflow:
+
+`Character + age/state | identity, styling and wardrobe refs by role @ actual version + path | changed / preserved | status + allowed scope + approval source | result link or ID | next step / blocker / stop`
+
+Use the project's selected profile only when relevant, as context, never authorization. Keep private notes out of the handoff. Apply status per reference and role:
+
+- **Candidate**: review only. Missing or conflicting authorization blocks the disputed use. Mark unknowns and keep the last confirmed in-scope reference.
+- **Local trial**: cite the decision and exact shot, look or test boundary. Stop there. One cut, a successful test or a newer filename cannot promote it or replace the master.
+- **Approved master**: require explicit designation for that version, role and scope in a director decision or authorized project record. Cite it. Costume approval does not transfer identity or authorize other ages.
+
+For drift, check the actual input bindings, versions and roles first, then compare camera angle, occlusion, movement and styling against the approved state. Identify the affected shot or frame and the smallest supported correction. If evidence is missing, report what is unverified. Preserve existing assets and approvals. A suspected board defect requires separate authorization to revise.
 
 ## Read the references
 

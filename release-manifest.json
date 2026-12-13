@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "collection": "Character Board",
   "variants": {
     "compact": {
@@ -24,11 +24,11 @@
     "docs/assets/character-board-hero-banner.svg": "7cfe881c59de5d7b9bf4f6452ae68498bd3c51d585c7388566ba6c59841c2606",
     "skill/character-board/LICENSE": "9a3b4b9eedbd77f7eea009a983aaec4f2e1dcfdf9011080aeb3922c6ea7de6eb",
     "skill/character-board/NOTICE": "10cfe0b380db8831ad51321794fda943f78c4870f65abc8436d4b8ed081d2af9",
-    "skill/character-board/SKILL.md": "982c3ccda36204c7ddcaa6454e4cab23612474020000f27ad7577ca0b03df0c7",
+    "skill/character-board/SKILL.md": "f43eca26ce1bbc4e91c1934032accc5678798c769027e02f817825fac619354b",
     "skill/character-board/agents/openai.yaml": "3ecc462276ce46a9ed88e9a26112060fe6f7884581a394910a2921782a4bd251",
     "skill/character-board-classic/LICENSE": "9a3b4b9eedbd77f7eea009a983aaec4f2e1dcfdf9011080aeb3922c6ea7de6eb",
     "skill/character-board-classic/NOTICE": "10cfe0b380db8831ad51321794fda943f78c4870f65abc8436d4b8ed081d2af9",
-    "skill/character-board-classic/SKILL.md": "719d74bc025bae39d7faacc46a2cb2e1bae544c0a948773f2430d5343402d46a",
+    "skill/character-board-classic/SKILL.md": "7cd85aa0eb0f8610a40d1a17e0918de11c7016e6c18e2b1b5cdefc29885342b6",
     "skill/character-board-classic/agents/openai.yaml": "2031f6d28388d439bbb17e787a9c2c564bed4990241bbae4638a58e4bcc54005"
   },
   "repository": "https://github.com/jamesltr0701-cell/character-board"
