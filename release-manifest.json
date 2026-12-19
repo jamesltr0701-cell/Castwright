@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-19",
   "collection": "Character Board",
   "variants": {
     "compact": {
@@ -18,18 +18,19 @@
     ".gitignore": "2c61771758df3e2c5a124523bc6182bd68aaf24fad5bf35178b69ccadb7c158a",
     "LICENSE": "9a3b4b9eedbd77f7eea009a983aaec4f2e1dcfdf9011080aeb3922c6ea7de6eb",
     "NOTICE": "10cfe0b380db8831ad51321794fda943f78c4870f65abc8436d4b8ed081d2af9",
-    "README.md": "8588d720c3e63e3f917004e5fef8431124e60c92e981fe649a231a1b1114734a",
-    "README.zh-CN.md": "6e780d05f0eb7498c8e677f7077ba008a2f150c5998da68080e1b685c19f4481",
+    "README.md": "6d02e74f3503b7e0164e8138dca36d3bc3ef84ad16344b90782913f8f75ede0d",
+    "README.zh-CN.md": "f909f6e53b537311c13340c04248dc25dcf63c68429e36ad97f8d24676ba5a2b",
     "docs/assets/character-board-hero-banner.png": "00927576c9829a27914e42c0d58402b0287ad2b32a0d89c886baacc3288c523c",
     "docs/assets/character-board-hero-banner.svg": "7cfe881c59de5d7b9bf4f6452ae68498bd3c51d585c7388566ba6c59841c2606",
     "skill/character-board/LICENSE": "9a3b4b9eedbd77f7eea009a983aaec4f2e1dcfdf9011080aeb3922c6ea7de6eb",
     "skill/character-board/NOTICE": "10cfe0b380db8831ad51321794fda943f78c4870f65abc8436d4b8ed081d2af9",
-    "skill/character-board/SKILL.md": "f43eca26ce1bbc4e91c1934032accc5678798c769027e02f817825fac619354b",
+    "skill/character-board/SKILL.md": "1dc745b7c6b90e3145108558bd174a09e4a7ef705682817d9b3968904d157f04",
     "skill/character-board/agents/openai.yaml": "3ecc462276ce46a9ed88e9a26112060fe6f7884581a394910a2921782a4bd251",
     "skill/character-board-classic/LICENSE": "9a3b4b9eedbd77f7eea009a983aaec4f2e1dcfdf9011080aeb3922c6ea7de6eb",
     "skill/character-board-classic/NOTICE": "10cfe0b380db8831ad51321794fda943f78c4870f65abc8436d4b8ed081d2af9",
     "skill/character-board-classic/SKILL.md": "7cd85aa0eb0f8610a40d1a17e0918de11c7016e6c18e2b1b5cdefc29885342b6",
-    "skill/character-board-classic/agents/openai.yaml": "2031f6d28388d439bbb17e787a9c2c564bed4990241bbae4638a58e4bcc54005"
+    "skill/character-board-classic/agents/openai.yaml": "2031f6d28388d439bbb17e787a9c2c564bed4990241bbae4638a58e4bcc54005",
+    "skill/character-board/scripts/check_crop.py": "d2ce6383934b0c1928c50437524cb99b1b63aa36539b78162bb57749dfe737ea"
   },
   "repository": "https://github.com/jamesltr0701-cell/character-board"
 }

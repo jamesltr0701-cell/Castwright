@@ -57,6 +57,16 @@ Name: Lin. A quiet, practical repair technician.
 
 The reference's visual medium stays intact: photorealistic sources remain photorealistic, and stylized sources remain stylized. Supplementary references should have clear roles, such as face, clothing or body construction. Neither Skill starts video production, invokes Framewright, or edits a film project.
 
+## From exploration to formal Compact
+
+Use independently or with a Castwright handoff. An exploration may keep the front head to assess proportions, shoulder width and front/rear consistency. A standalone Portrait selected for publicity does not confer publication rights or replace the approved identity.
+
+- **Review:** “Can we use this exploration with a front head?” Assess the look and report remaining formal layout issues. Leave the original intact.
+- **Approved layout:** “Crop only the center front to the collar without redrawing.” Use a non-generative edit on a copy. Preserve the neck and shoulder joins, body scale, left portrait and full rear view. Recheck alignment.
+- **Decision needed:** Hair obscures the collar or a mechanical fitting would have to move. Explain the risk. The director may keep the original or approve a specific repair. Layout permission does not cover reconstruction.
+
+The optional [read-only pixel check](skill/character-board/scripts/check_crop.py) detects changes outside a rectangular edit region. It cannot judge the neckline. High resolution helps inspect hair, fabric and attachments. Video consistency benefits require a controlled comparison.
+
 ## What a board establishes
 
 Compact checks each study separately. The center view ends at the collar with gray above it. The rear keeps the whole head and hairstyle without showing a face. Compare soles, knees, pelvis and shoulders across both views. For changes, check the protected features against the approved reference and the edit target. The review flags defects and uncertainties for your decision. It does not authorize a paid retry.

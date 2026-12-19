@@ -8,7 +8,25 @@ license: "See LICENSE (Apache 2.0 + Commons Clause 1.0)"
 
 Use Compact when the user leaves the layout open. Do not ask them to choose a version or suggest Classic as a fallback. A different aspect ratio or an older multiview reference alone does not change the layout. Reserve Classic for explicit requests.
 
-For review only, inspect the supplied board and return the verdict without generating. If the original references are missing, assess the layout and mark likeness unverified. For prompt-only requests, return the specification and stop before generation. For creation or edit requests, deliver one finished board image using the built-in image-generation tool. The default is a horizontal 4:3 composition with exactly three studies and only one visible face.
+For review only, inspect the supplied board and return the verdict without editing or generating. If the original references are missing, assess the layout and mark likeness unverified. For prompt-only requests, return the specification and stop before generation. For new boards and authorized generative edits, deliver one finished board image using the built-in image-generation tool. The default is a horizontal 4:3 composition with exactly three studies and only one visible face.
+
+## From exploration to formal Compact
+
+Identify the requested task and the source's role separately. Accept a direct request or a Castwright handoff without requiring another installation.
+
+- **Exploration Compact.** A front head is optional here. Before cropping, use it when visible to check head scale, shoulders and stance against the rear. Review the actual neckline, nape, hair and any device attachments. A useful exploration can still fail the formal layout. Showing a sample or choosing a look does not authorize editing.
+- **Independent Portrait.** Keep it separate. Publicity use, publication permission and production identity approval are distinct. Use it for a board only in its assigned role. Retain the established identity for a settled look. Do not automatically deliver a second portrait, replace the master or infer build from the face.
+- **Formal Compact.** Apply the layout and inspection gates below. The extra front head is never part of the formal deliverable. If the source already meets the brief, reuse it within scope.
+
+For an existing board, separate these decisions **before** editing:
+
+1. **Keep or review.** Default to preserving the selected original. Report the smallest useful change and the option to leave it alone. A request to assess a crop is not permission to perform it.
+2. **Approved layout only.** When explicitly authorized, perform the specified non-generative operation directly on a new copy. For a center-head crop, mask only the head above the visible neck base and restore adjacent neutral gray. Keep the canvas, body scale and placement, collar, visible neck hardware, shoulder contours, portrait and rear pixels intact. No stretching, resampling or generative fill. Skip Generate. Compare before/after at native size, verify protected pixels and recheck the formal layout including shoulders, pelvis, knees and soles. Return the derivative and its source, not a new master.
+3. **Structural or quality risk.** If hair hides a collar, an attachment crosses the cut, or a fix would reconstruct anatomy, move joints, change proportions, identity, mechanical state or image quality, pause that change. Explain what would be invented or lost, recommend a scope and let the director keep the original or specifically authorize repair. Never silently substitute generation for a blocked crop.
+
+For a simple rectangular edit on matching 8-bit RGB/RGBA PNGs, optionally run `python3 scripts/check_crop.py BEFORE AFTER LEFT TOP RIGHT BOTTOM` from this skill (Pillow 10+). Inspect both images first. Supply tight pixel bounds around the editable head only, origin top left, right/bottom exclusive, ending before protected anatomy. Never widen the bounds to hide drift. For irregular edges use an exact mask comparison instead. A pass only confirms changed pixels are confined to that region. Inspect the crop edge for hair remnants, gray seams, lost neck details and invented sockets. If comparison is unavailable, report it as unverified.
+
+Use high resolution for inspecting styling, texture and joins. Keep the original, upscale and platform copy distinct. Check for changed details. Higher resolution alone does not establish better video consistency without a controlled comparison.
 
 ## Project handoff and drift
 
@@ -26,7 +44,7 @@ For drift, check the actual input bindings, versions and roles first, then compa
 
 ## Read the references
 
-Use the supplied character image as the identity and design authority. A local image must be inspected with the image-viewing tool before generation and included through the generator's supported image-input mechanism. Do not reconstruct the person from text while omitting their reference.
+Use the designated character reference as the identity and design authority. Inspect local images with the image-viewing tool. For generation, include the references through the generator's supported image-input mechanism. Do not reconstruct the person from text while omitting their reference.
 
 If no usable image is supplied or selected from the project, ask for one. Infer a missing name or short role only when it is clear; do not block a usable visual request on a biography.
 
@@ -90,7 +108,7 @@ Include the center crop, shared body landmarks and the profile's distinctive vis
 
 ## Inspect the actual image before delivery
 
-Inspect the whole board for layout, then compare the details with the sources at sufficient resolution. For reviews, run the same checks on the existing image. Mark each check pass, fail or uncertain internally. Never infer a pass from prompt wording.
+Inspect the whole board for layout, then compare the details with the sources at sufficient resolution. Apply the following gates to formal boards. For exploration reviews, separate design usefulness from formal readiness. Mark each check pass, fail or uncertain internally. Never infer a pass from prompt wording.
 
 1. **Count by location.** Left has one intact head and the only visible face. Center has zero heads. Inspect the space above the collar for any chin, hair, head outline, blurred face or placeholder. Right has one intact rear head and zero visible faces. A faceless center head still fails. Check the three silhouettes stay separate and hands and feet fit.
 2. **Compare horizontal landmarks.** Trace across from the rear soles to the front soles, then compare knee centers, pelvis and the midpoint of the two shoulder joints. Use corresponding anatomical points even under different collar heights, pads or bags. Check each shoulder for unintended tilt, allowing documented asymmetry. A common vertical offset suggests placement error. A growing offset toward the shoulders suggests scale drift. A single displaced joint suggests local distortion. Flag visible mismatch, never force natural asymmetry level. If clothing hides a landmark, use available evidence and disclose material uncertainty.
