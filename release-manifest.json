@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "collection": "Character Board",
+  "collection": "Castwright",
   "variants": {
     "compact": {
       "skill": "character-board",
@@ -11,26 +11,47 @@
       "skill": "character-board-classic",
       "canvas": "2:1 landscape",
       "folder": "skill/character-board-classic"
+    },
+    "castwright": {
+      "skill": "castwright",
+      "folder": "skill/castwright",
+      "includes": [
+        "casting",
+        "compact",
+        "classic"
+      ]
     }
   },
   "license": "Apache License 2.0 + Commons Clause License Condition v1.0",
   "files_sha256": {
-    ".gitignore": "2c61771758df3e2c5a124523bc6182bd68aaf24fad5bf35178b69ccadb7c158a",
-    "LICENSE": "9a3b4b9eedbd77f7eea009a983aaec4f2e1dcfdf9011080aeb3922c6ea7de6eb",
-    "NOTICE": "10cfe0b380db8831ad51321794fda943f78c4870f65abc8436d4b8ed081d2af9",
-    "README.md": "6d02e74f3503b7e0164e8138dca36d3bc3ef84ad16344b90782913f8f75ede0d",
-    "README.zh-CN.md": "f909f6e53b537311c13340c04248dc25dcf63c68429e36ad97f8d24676ba5a2b",
+    ".gitignore": "290d20c973e3c6d83e0ccd6f07a2b385ada9e380b0b73772c5186d08290836ad",
+    "LICENSE": "10ea4abb04af03e93e92652c555ec6ef84ea916f61d1657908b846ca67cfd5a0",
+    "NOTICE": "486f71f895e64ac3c4569e1fdaa0df7c372d85f4f8caf35fff154115003234d6",
+    "README.md": "a0024d016a285a72e1b0f1d586cc21fb9b81059f1138e687ae90ffc4c1c80a4c",
+    "README.zh-CN.md": "c1e4636ec85cf42cc7c0c54f07d6e6a7629d1348b24829043c5bc93951025803",
+    "docs/assets/castwright-hero-banner.png": "463a4fc52fe5b3a76b5246b2d7c89b519458c12f4befeaecd1ed3ca138ba4b3a",
+    "docs/assets/castwright-hero-banner.svg": "aa19775f0879444ddf57a1c5e7328f3f95196ab8c1dc2108c651b02f396ee225",
     "docs/assets/character-board-hero-banner.png": "00927576c9829a27914e42c0d58402b0287ad2b32a0d89c886baacc3288c523c",
     "docs/assets/character-board-hero-banner.svg": "7cfe881c59de5d7b9bf4f6452ae68498bd3c51d585c7388566ba6c59841c2606",
+    "skill/castwright/LICENSE": "10ea4abb04af03e93e92652c555ec6ef84ea916f61d1657908b846ca67cfd5a0",
+    "skill/castwright/NOTICE": "486f71f895e64ac3c4569e1fdaa0df7c372d85f4f8caf35fff154115003234d6",
+    "skill/castwright/SKILL.md": "935925571f2320c5bdaf09a12f40d689258de26a90ee8c27078683166a20de3b",
+    "skill/castwright/agents/openai.yaml": "d3e83d4fae657733fea3d167ad745e299a5e2cc08574c6f40fcc6c5bb5052992",
+    "skill/castwright/references/casting.md": "556f34fb64efa4c87fc002697f1c3c5b3f9e9f4b468b010421c6ca5678850ee8",
+    "skill/castwright/references/classic.md": "e4c8db0a75168d478efb2f5509d0320c55db2f3644905a1c7eb9943e61fe6216",
+    "skill/castwright/references/compact.md": "e267ee73867da033c813d6d8db1d73225717165009c97b670b253d120d908f2a",
+    "skill/castwright/scripts/check_crop.py": "d2ce6383934b0c1928c50437524cb99b1b63aa36539b78162bb57749dfe737ea",
     "skill/character-board/LICENSE": "9a3b4b9eedbd77f7eea009a983aaec4f2e1dcfdf9011080aeb3922c6ea7de6eb",
     "skill/character-board/NOTICE": "10cfe0b380db8831ad51321794fda943f78c4870f65abc8436d4b8ed081d2af9",
     "skill/character-board/SKILL.md": "1dc745b7c6b90e3145108558bd174a09e4a7ef705682817d9b3968904d157f04",
     "skill/character-board/agents/openai.yaml": "3ecc462276ce46a9ed88e9a26112060fe6f7884581a394910a2921782a4bd251",
+    "skill/character-board/scripts/check_crop.py": "d2ce6383934b0c1928c50437524cb99b1b63aa36539b78162bb57749dfe737ea",
     "skill/character-board-classic/LICENSE": "9a3b4b9eedbd77f7eea009a983aaec4f2e1dcfdf9011080aeb3922c6ea7de6eb",
     "skill/character-board-classic/NOTICE": "10cfe0b380db8831ad51321794fda943f78c4870f65abc8436d4b8ed081d2af9",
     "skill/character-board-classic/SKILL.md": "7cd85aa0eb0f8610a40d1a17e0918de11c7016e6c18e2b1b5cdefc29885342b6",
-    "skill/character-board-classic/agents/openai.yaml": "2031f6d28388d439bbb17e787a9c2c564bed4990241bbae4638a58e4bcc54005",
-    "skill/character-board/scripts/check_crop.py": "d2ce6383934b0c1928c50437524cb99b1b63aa36539b78162bb57749dfe737ea"
+    "skill/character-board-classic/agents/openai.yaml": "2031f6d28388d439bbb17e787a9c2c564bed4990241bbae4638a58e4bcc54005"
   },
-  "repository": "https://github.com/jamesltr0701-cell/character-board"
+  "repository": "https://github.com/jamesltr0701-cell/character-board",
+  "skill": "skill/castwright",
+  "version": "1.0.0"
 }

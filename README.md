@@ -1,16 +1,32 @@
-# Character Board
+# Castwright
 
-<p align="center"><img src="docs/assets/character-board-hero-banner.png" alt="Character Board — Classic 2:1 and Compact 4:3 layouts" width="100%"></p>
+<p align="center"><img src="docs/assets/castwright-hero-banner.png" alt="Castwright — Casting, wardrobe and character boards" width="100%"></p>
 
-> Two independently installable character-reference Skills for AI filmmaking.
+[Wright Family](https://github.com/jamesltr0701-cell/Wright-Family)　·　[简体中文](README.zh-CN.md)
 
-Codex Skills · Source available · [简体中文](README.zh-CN.md)
+> From the first casting idea to a character board the crew can use.
 
-Character Board defaults to **Compact** for production. It creates one board from character references and supports wardrobe changes, character states and local repairs. For a review alone, supply the existing board. Classic is available by explicit invocation only.
+Start with casting, a portrait, or an existing reference. The exploration sheet can keep the front head for a proportion check. Once the director picks the look, make one formal **Compact** board. Ask for **Classic** to get the five-angle layout. Both are included in one install.
 
-Both preserve the supplied character's identity, outfit, proportions, materials and visual style. They generate the board directly; prompt text is the deliverable only when you explicitly request it.
+## Try a scene
 
-## Choose a layout
+```text
+$castwright Explore the night clerk. I want to recognize her from her rolled cuff before I see her face. Give me a Compact study and a separate portrait as prompts only.
+```
+
+With a supplied board, try `$castwright Review Compact only. Compare the shoulders, wrist attachment and boot line. Do not edit.` The [casting guide](skill/castwright/references/casting.md) covers identity and wardrobe. The [Compact](skill/castwright/references/compact.md) and [Classic](skill/castwright/references/classic.md) chapters describe each layout.
+
+## Install
+
+```text
+$skill-installer install the skill from https://github.com/jamesltr0701-cell/Castwright/tree/main/skill/castwright
+```
+
+Start a new chat after installation and use `$castwright`.
+
+The original board commands still work as standalone installs. You can skip both if you use Castwright.
+
+## Character Board compatibility
 
 | | Compact | Classic |
 | --- | --- | --- |
@@ -25,18 +41,18 @@ Both preserve the supplied character's identity, outfit, proportions, materials 
 
 Classic preserves the earlier multiview layout as a separate Skill. Compact is the current default at the existing `character-board` installation path. You can install either one or both; they have different invocation names and no runtime dependency on each other.
 
-## Install and use
+## Optional legacy installs
 
 For Compact, ask Codex:
 
 ```text
-$skill-installer install the skill from https://github.com/jamesltr0701-cell/character-board/tree/main/skill/character-board
+$skill-installer install the skill from https://github.com/jamesltr0701-cell/Castwright/tree/main/skill/character-board
 ```
 
 For Classic:
 
 ```text
-$skill-installer install the skill from https://github.com/jamesltr0701-cell/character-board/tree/main/skill/character-board-classic
+$skill-installer install the skill from https://github.com/jamesltr0701-cell/Castwright/tree/main/skill/character-board-classic
 ```
 
 Alternatively, copy the chosen folder into your project's `.agents/skills/` under its matching name. Keep its `LICENSE` and `NOTICE` with it. To update an existing installation, replace that installed Skill through your usual update workflow rather than installing a second copy under the same name.
@@ -77,12 +93,12 @@ Compact checks build separately from alignment. Even when the views line up, it 
 
 ## Repository
 
-The canonical editable source for these two Skills is this repository's `skill/` directory. Public documentation and the vector/raster banner live alongside them. Private production materials, character images and local evaluation records are excluded. Earlier retired tools remain available in Git history rather than as current installable entrypoints.
+The canonical editable source for Castwright and its two legacy entry points is this repository's `skill/` directory. Public documentation and the vector/raster banner live alongside them. Private production materials, character images and local evaluation records are excluded. Earlier retired tools remain available in Git history rather than as current installable entrypoints.
 
 [Framewright](https://github.com/jamesltr0701-cell/framewright) handles director-steered cinematic compilation. [Playwright](https://github.com/jamesltr0701-cell/Playwright) handles screenwriting and performance. Character Board can be used independently of both.
 
 ## License and attribution
 
-Original Character Board material is available under the [Apache License 2.0 with the Commons Clause License Condition v1.0](LICENSE), following the licensing scheme used by Framewright and Playwright. This is **source available**. Both layouts use the same terms; each installable folder includes a complete `LICENSE` and `NOTICE`.
+Castwright and Character Board is available under the [Apache License 2.0 with the Commons Clause License Condition v1.0](LICENSE), following the licensing scheme used by Framewright and Playwright. This is **source available**. Both layouts use the same terms; each installable folder includes a complete `LICENSE` and `NOTICE`.
 
 Keep the project attribution and applicable terms when redistributing the Skills; see [NOTICE](NOTICE). Using them to make character images, films, advertisements or other creative work does not require Tairan Li to be credited in that work.

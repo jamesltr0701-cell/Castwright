@@ -1,14 +1,32 @@
-# Character Board
+# Castwright
 
-<p align="center"><img src="docs/assets/character-board-hero-banner.png" alt="Character Board：Classic 2:1 与 Compact 4:3 两种排版" width="100%"></p>
+<p align="center"><img src="docs/assets/castwright-hero-banner.png" alt="Castwright — 选角、服化与人物卡" width="100%"></p>
 
-> 同一仓库，两种可以独立安装的人物参考卡 Skill。
+[Wright Family](https://github.com/jamesltr0701-cell/Wright-Family/blob/main/README.zh-CN.md)　·　[English](README.md)
 
-Codex Skills · 源码可见 · [English](README.md)
+> 从第一次选角到交给剧组的人物卡。
 
-日常制作默认使用 **Compact**。附上角色参考即可直接生成一张人物卡，也可以沿用已确认的角色换装、调整身体状态或局部修图。只要求验收时，直接检查已有图片。只要求提示词时，交付文字。经典版仅在明确调用 `$character-board-classic` 时使用。
+可以从选角、肖像或现有参考开始。探索卡正面可保留头部，方便比较身材比例。导演定下造型后，正式卡默认用 **Compact**，需要五角度时明确说 **Classic**。装一次就能用两种。
 
-## 选择排版
+## 试一场戏
+
+```text
+$castwright 设计夜班前台。先看到卷起的袖口，再看到脸，也要能认出是她。给我探索卡和独立肖像两条提示词，只交文字。
+```
+
+已有图时可以说 `$castwright 只验收 Compact，对比肩宽、手腕接口和鞋底线，不改图。` [选角](skill/castwright/references/casting.md)管身份与服化，[Compact](skill/castwright/references/compact.md) 和 [Classic](skill/castwright/references/classic.md) 各有完整排版规范。
+
+## 安装
+
+```text
+$skill-installer install the skill from https://github.com/jamesltr0701-cell/Castwright/tree/main/skill/castwright
+```
+
+安装后在新对话里使用 `$castwright`。
+
+如需沿用旧工作流，下面两个入口仍可独立安装。已安装 Castwright 就不需要另装。
+
+## Character Board 兼容入口
 
 | | Compact 新版 | Classic 经典版 |
 | --- | --- | --- |
@@ -23,18 +41,18 @@ Codex Skills · 源码可见 · [English](README.md)
 
 旧版多视图排版保留为独立的 Classic。现有 `character-board` 安装路径采用新版 Compact。两者可以任选，也可以同时安装；调用名不同，互不依赖。
 
-## 安装与使用
+## 旧版入口（可选）
 
 安装新版 Compact：
 
 ```text
-$skill-installer install the skill from https://github.com/jamesltr0701-cell/character-board/tree/main/skill/character-board
+$skill-installer install the skill from https://github.com/jamesltr0701-cell/Castwright/tree/main/skill/character-board
 ```
 
 安装经典版 Classic：
 
 ```text
-$skill-installer install the skill from https://github.com/jamesltr0701-cell/character-board/tree/main/skill/character-board-classic
+$skill-installer install the skill from https://github.com/jamesltr0701-cell/Castwright/tree/main/skill/character-board-classic
 ```
 
 也可以将选中的整个目录复制到项目的 `.agents/skills/` 下，保留对应目录名和其中的 `LICENSE`、`NOTICE`。已有同名安装时，通过原来的更新方式替换，不再并列安装第二份同名 Skill。
@@ -75,12 +93,12 @@ Compact 会单独检查身材比例。即使正背身完全对齐，也要对照
 
 ## 仓库与相关项目
 
-两个 Skill 的唯一可编辑源为本仓库 `skill/` 下对应目录。公开说明和矢量／PNG banner 一并保存；私人制作材料、角色图片与本地验证记录不进入发布包。已退役工具保留于 Git 历史，不再作为当前安装入口。
+Castwright 与两个兼容入口的可编辑源为本仓库 `skill/` 下对应目录。公开说明和矢量／PNG banner 一并保存；私人制作材料、角色图片与本地验证记录不进入发布包。已退役工具保留于 Git 历史，不再作为当前安装入口。
 
 [Framewright](https://github.com/jamesltr0701-cell/framewright)负责导演意图到影视生成提示词的编译；[Playwright](https://github.com/jamesltr0701-cell/Playwright)负责编剧与表演蓝图。Character Board 可以独立使用。
 
 ## 授权与署名
 
-原创 Character Board 材料采用与 Framewright、Playwright 相同的 [Apache License 2.0 + Commons Clause License Condition v1.0](LICENSE)。这是 **source available／源码可见** 的授权；两种排版适用同一条款，各自安装目录均含完整 `LICENSE` 与 `NOTICE`。
+Castwright 与 Character Board采用与 Framewright、Playwright 相同的 [Apache License 2.0 + Commons Clause License Condition v1.0](LICENSE)。这是 **source available／源码可见** 的授权；两种排版适用同一条款，各自安装目录均含完整 `LICENSE` 与 `NOTICE`。
 
 再分发 Skill 时保留项目归属和适用授权通知，详见 [NOTICE](NOTICE)。使用它制作角色图片、影片、广告等创作作品，不要求因此在作品中署名 Tairan Li。

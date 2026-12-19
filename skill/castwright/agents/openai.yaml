@@ -1,0 +1,4 @@
+interface:
+  display_name: "Castwright"
+  short_description: "Cast characters and build reference boards"
+  default_prompt: "Use $castwright to explore a character in a Compact study and a separate portrait. Give me prompts only."

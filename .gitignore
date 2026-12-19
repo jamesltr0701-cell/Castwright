@@ -20,3 +20,4 @@ work/
 
 # Public brand artwork only; keep production images excluded.
 !docs/assets/character-board-hero-banner.png
+!docs/assets/castwright-hero-banner.png
